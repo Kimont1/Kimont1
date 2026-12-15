@@ -1,16 +1,15 @@
-## Hi there 👋
+# Egor Stepkin
 
-<!--
-**Kimont1/Kimont1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build tools for IT support teams. I use PowerShell for Windows deployments and diagnostics, and Python for email processing and reporting.
 
-Here are some ideas to get you started:
+## [Inbox Router](https://github.com/Kimont1/inbox-router)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Which team should handle a customer email? Inbox Router reads exported emails, suggests a queue and writes a CSV report. A message about a payment error goes to a person for review because it matches both billing and support.
+
+[![Tests](https://github.com/Kimont1/inbox-router/actions/workflows/tests.yml/badge.svg)](https://github.com/Kimont1/inbox-router/actions/workflows/tests.yml)
+
+[See the sample report](https://github.com/Kimont1/inbox-router/blob/main/example.csv) · [Run the demo with Python or Docker](https://github.com/Kimont1/inbox-router#readme)
+
+## Work with me
+
+I’m available for freelance work on Windows automation, Microsoft 365 workflows and diagnostic reporting. [Message me on LinkedIn](https://www.linkedin.com/in/egor-stepkin-b415b5456/) with a task your team repeats and the output you need.
